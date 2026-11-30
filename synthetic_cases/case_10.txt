@@ -1,0 +1,11 @@
+Patient: Michael Braun
+Geburtsdatum: 17.02.1968
+
+Der Patient wurde zur Kontrolle einer chronischen
+ Hepatitis-C-Infektion stationär aufgenommen.
+
+Die Laboruntersuchung zeigte erhöhte Leberwerte.
+
+Es erfolgte eine antivirale Therapie.
+
+Der Patient wurde in stabilem Zustand entlassen.

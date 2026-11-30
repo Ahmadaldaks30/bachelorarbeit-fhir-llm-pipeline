@@ -1,0 +1,18 @@
+Patient: Peter Müller
+Geburtsdatum: 22.01.1958
+
+Der Patient wurde aufgrund von Fieber, Husten und Atemnot 
+stationär aufgenommen.
+
+Nach der klinischen Untersuchung sowie einer Röntgenaufnahme
+ des Thorax wurde eine bakterielle Pneumonie diagnostiziert.
+  Die Körpertemperatur betrug 39,1 °C.
+
+Während des stationären Aufenthalts erfolgte eine antibiotische
+ Therapie mit Amoxicillin sowie eine Röntgenuntersuchung
+  des Thorax.
+
+Unter der Behandlung besserte sich der klinische Zustand
+ deutlich. Der Patient konnte in stabilem Allgemeinzustand
+  entlassen werden. Eine ambulante Kontrolle beim Hausarzt
+   wurde empfohlen.

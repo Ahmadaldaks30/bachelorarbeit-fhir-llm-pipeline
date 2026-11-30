@@ -1,0 +1,15 @@
+Patient: Sabine Krüger
+Geburtsdatum: 14.06.1959
+
+Die Patientin wurde aufgrund zunehmender Atemnot und produktivem
+ Husten stationär aufgenommen.
+
+Nach der klinischen Untersuchung und einer Lungenfunktionsprüfung
+ wurde eine chronisch obstruktive Lungenerkrankung
+  (COPD) diagnostiziert. Die Sauerstoffsättigung betrug 89 %.
+
+Während des stationären Aufenthalts erfolgte eine
+ Inhalationstherapie mit Tiotropium sowie eine 
+ Sauerstofftherapie.
+
+Nach klinischer Stabilisierung wurde die Patientin entlassen.

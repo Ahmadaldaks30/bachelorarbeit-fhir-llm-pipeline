@@ -1,0 +1,13 @@
+Patient: Maria Klein
+Geburtsdatum: 02.04.1971
+
+Die Patientin wurde aufgrund starker Oberbauchschmerzen
+ stationär aufgenommen.
+
+Nach klinischer Untersuchung und Sonographie wurde
+ eine akute Cholezystitis diagnostiziert.
+  Die Sonographie zeigte mehrere Gallensteine.
+
+Es erfolgte eine laparoskopische Cholezystektomie.
+
+Die Patientin wurde komplikationslos entlassen.

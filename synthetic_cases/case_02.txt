@@ -1,0 +1,16 @@
+Patient: Anna Schneider
+Geburtsdatum: 18.09.1965
+
+Die Patientin wurde aufgrund wiederholt erhöhter Blutdruckwerte
+ und Kopfschmerzen stationär aufgenommen.
+
+Nach der klinischen Untersuchung wurde eine arterielle Hypertonie
+ diagnostiziert. Während des stationären Aufenthalts wurde ein Bl
+ utdruck von 175/100 mmHg gemessen.
+
+Es erfolgte eine Blutdruckmessung sowie die Einleitung einer
+ medikamentösen Therapie mit Ramipril 5 mg einmal täglich.
+
+Die Patientin wurde in stabilem Allgemeinzustand entlassen.
+ Es wurden regelmäßige Blutdruckkontrollen sowie eine ambulante
+  hausärztliche Weiterbehandlung empfohlen.

@@ -1,0 +1,17 @@
+Patient: Maria Hoffmann
+Geburtsdatum: 07.11.1952
+
+Die Patientin wurde aufgrund zunehmender Müdigkeit,
+ verminderter Belastbarkeit und erhöhter Kreatininwerte stationär
+  aufgenommen.
+
+Nach den klinischen und laborchemischen Untersuchungen wurde
+ eine chronische Niereninsuffizienz Stadium 3 diagnostiziert.
+  Der Kreatininwert betrug 2,3 mg/dl.
+
+Während des stationären Aufenthalts erfolgte eine
+ Blutuntersuchung sowie die Anpassung der antihypertensiven
+  Medikation.
+
+Die Patientin wurde in stabilem Allgemeinzustand entlassen.
+ Regelmäßige nephrologische Kontrollen wurden empfohlen.

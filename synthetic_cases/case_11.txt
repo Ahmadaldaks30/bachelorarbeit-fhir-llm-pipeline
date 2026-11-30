@@ -1,0 +1,11 @@
+Patient: Petra Neumann
+Geburtsdatum: 05.05.1956
+
+Die Patientin wurde aufgrund einer bekannten Leberzirrhose
+ stationär aufgenommen.
+
+Die Sonographie zeigte Aszites.
+
+Es erfolgte eine therapeutische Aszitespunktion.
+
+Die Patientin wurde nach erfolgreicher Behandlung entlassen.
