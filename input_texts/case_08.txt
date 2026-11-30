@@ -1,0 +1,12 @@
+Patient: Thomas Berger
+Geburtsdatum: 03.12.1963
+
+Der Patient wurde zur Verlaufskontrolle eines bekannten
+hepatozellulären Karzinoms stationär aufgenommen.
+
+Im MRT der Leber zeigte sich eine Läsion im Segment VIII mit
+einem Durchmesser von 28 mm.
+
+Es erfolgte eine transarterielle Chemoembolisation (TACE).
+
+Der Patient wurde in stabilem Allgemeinzustand entlassen.

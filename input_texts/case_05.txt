@@ -1,0 +1,14 @@
+Patient: Lukas Weber
+Geburtsdatum: 15.04.1992
+
+Der Patient stellte sich aufgrund von Atemnot, Husten und pfeifender Atmung
+ in der Notaufnahme vor.
+
+Nach der klinischen Untersuchung wurde ein Asthma bronchiale
+ diagnostiziert. Die Sauerstoffsättigung betrug 92 %.
+
+Es erfolgte eine Inhalationstherapie mit Salbutamol
+ sowie eine Lungenfunktionsprüfung.
+
+Nach deutlicher Besserung der Beschwerden konnte der Patient
+ entlassen werden.

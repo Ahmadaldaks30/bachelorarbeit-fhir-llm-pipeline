@@ -1,0 +1,18 @@
+Patient: Max Mustermann
+Geburtsdatum: 12.03.1970
+
+Der Patient wurde aufgrund von anhaltendem Durst,
+ häufigem Wasserlassen und allgemeiner Müdigkeit stationär
+  aufgenommen.
+
+Nach der klinischen Untersuchung sowie einer Blutuntersuchung
+ wurde ein Diabetes mellitus Typ 2 diagnostiziert.
+  Der HbA1c-Wert betrug 8,4 % und bestätigte eine unzureichende Blutzuckereinstellung.
+
+Während des stationären Aufenthalts erfolgte eine diabetologische
+ Beratung sowie die Einleitung einer medikamentösen Therapie
+  mit Metformin. Zusätzlich wurde eine Blutuntersuchung durchgeführt.
+
+Der Patient konnte in stabilem Allgemeinzustand entlassen werden.
+ Es wurden regelmäßige hausärztliche Kontrollen sowie
+  eine Anpassung der Ernährung empfohlen.

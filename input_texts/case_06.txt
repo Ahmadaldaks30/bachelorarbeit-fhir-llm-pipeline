@@ -1,0 +1,15 @@
+Patient: Karl Fischer
+Geburtsdatum: 09.02.1948
+
+Der Patient wurde aufgrund zunehmender Luftnot und 
+geschwollener Unterschenkel stationär aufgenommen.
+
+Die Untersuchungen ergaben eine chronische Herzinsuffizienz.
+ In der Echokardiographie zeigte sich eine linksventrikuläre
+  Ejektionsfraktion von 35 %.
+
+Während des stationären Aufenthalts erfolgte eine
+ Echokardiographie sowie die Anpassung der
+  Herzinsuffizienzmedikation.
+
+Der Patient wurde in stabilem Zustand entlassen.

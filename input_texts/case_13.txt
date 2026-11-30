@@ -1,0 +1,14 @@
+Patient: Thomas Richter
+Geburtsdatum: 18.09.1960
+
+Der Patient wurde aufgrund starker Brustschmerzen
+stationär aufgenommen.
+
+Nach klinischer Untersuchung und EKG wurde ein akuter
+Myokardinfarkt diagnostiziert. Das Troponin war mit
+2,4 ng/ml deutlich erhöht.
+
+Es erfolgte eine Koronarangiographie mit Implantation
+eines Koronarstents.
+
+Der Patient wurde in stabilem Allgemeinzustand entlassen.

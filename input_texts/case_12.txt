@@ -1,0 +1,11 @@
+Patient: Andreas Hoffmann
+Geburtsdatum: 28.01.1954
+
+Der Patient wurde aufgrund von Herzrasen stationär aufgenommen.
+
+Im EKG zeigte sich Vorhofflimmern mit einer Herzfrequenz
+von 130 Schlägen pro Minute.
+
+Es erfolgte eine medikamentöse Frequenzkontrolle mit Bisoprolol.
+
+Der Patient wurde in stabilem Zustand entlassen.

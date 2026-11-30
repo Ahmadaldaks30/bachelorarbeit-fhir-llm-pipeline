@@ -1,0 +1,12 @@
+Patient: Julia Wagner
+Geburtsdatum: 21.08.1975
+
+Die Patientin stellte sich aufgrund eines malignen
+Melanoms der linken Schulter stationär vor.
+
+Die histopathologische Untersuchung bestätigte die Diagnose
+eines malignen Melanoms mit einer Tumordicke von 2,1 mm.
+
+Es erfolgte eine vollständige chirurgische Exzision des Tumors.
+
+Die Patientin wurde komplikationslos entlassen.

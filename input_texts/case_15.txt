@@ -1,0 +1,13 @@
+Patient: Stefan Wolf
+Geburtsdatum: 11.12.1980
+
+Der Patient wurde aufgrund von Fieber mit einer Körpertemperatur
+von 39,0 °C und Flankenschmerzen stationär aufgenommen.
+
+Nach Laboruntersuchung wurde eine akute Pyelonephritis
+diagnostiziert. Die Urinkultur zeigte Escherichia coli.
+
+Es erfolgte eine intravenöse antibiotische Therapie
+mit Ceftriaxon.
+
+Der Patient wurde in stabilem Zustand entlassen.
