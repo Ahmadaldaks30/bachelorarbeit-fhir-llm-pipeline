@@ -1,0 +1,28 @@
+{
+  "patient": {
+    "first_name": "Maria",
+    "last_name": "Hoffmann",
+    "birth_date": "1952-11-07"
+  },
+  "conditions": [
+    {
+      "text": "chronic kidney disease stage 3",
+      "status": "confirmed"
+    }
+  ],
+  "observations": [
+    {
+      "text": "creatinine",
+      "value": 2.3,
+      "unit": "mg/dl"
+    }
+  ],
+  "procedures": [
+    {
+      "text": "blood test"
+    },
+    {
+      "text": "adjustment of antihypertensive medication"
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "resourceType": "Bundle",
+  "type": "collection",
+  "entry": [
+    {
+      "fullUrl": "urn:uuid:e8ecb784-e740-45c8-93fc-8fc388815651",
+      "resource": {
+        "resourceType": "Patient",
+        "name": [
+          {
+            "family": "Klein",
+            "given": [
+              "Maria"
+            ]
+          }
+        ],
+        "birthDate": "1971-04-02"
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:cbeb0055-3883-44de-85e7-74a93e48d856",
+      "resource": {
+        "resourceType": "Procedure",
+        "status": "completed",
+        "subject": {
+          "reference": "urn:uuid:e8ecb784-e740-45c8-93fc-8fc388815651"
+        },
+        "code": {
+          "text": "Sonographie"
+        }
+      }
+    }
+  ]
+}

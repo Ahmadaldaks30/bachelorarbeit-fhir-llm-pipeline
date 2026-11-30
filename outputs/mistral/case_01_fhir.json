@@ -1,0 +1,111 @@
+{
+  "resourceType": "Bundle",
+  "type": "collection",
+  "entry": [
+    {
+      "fullUrl": "urn:uuid:cf37773e-c584-41f6-8821-b34687a0bb43",
+      "resource": {
+        "resourceType": "Patient",
+        "name": [
+          {
+            "family": "Mustermann",
+            "given": [
+              "Max"
+            ]
+          }
+        ],
+        "birthDate": "1970-03-12"
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:5d33f2dd-a19a-4104-8881-25f842737317",
+      "resource": {
+        "resourceType": "Condition",
+        "subject": {
+          "reference": "urn:uuid:cf37773e-c584-41f6-8821-b34687a0bb43"
+        },
+        "verificationStatus": {
+          "coding": [
+            {
+              "system": "http://terminology.hl7.org/CodeSystem/condition-ver-status",
+              "code": "confirmed",
+              "display": "Confirmed"
+            }
+          ]
+        },
+        "code": {
+          "text": "Diabetes mellitus Typ 2"
+        }
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:bdb5dde6-5b3b-43f2-b66a-3478831bf3dc",
+      "resource": {
+        "resourceType": "Observation",
+        "status": "final",
+        "subject": {
+          "reference": "urn:uuid:cf37773e-c584-41f6-8821-b34687a0bb43"
+        },
+        "code": {
+          "text": "HbA1c-Wert"
+        },
+        "valueQuantity": {
+          "value": 8.4,
+          "unit": "%"
+        }
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:f96b86cf-33be-4fc4-8841-8225316a4be5",
+      "resource": {
+        "resourceType": "Procedure",
+        "status": "completed",
+        "subject": {
+          "reference": "urn:uuid:cf37773e-c584-41f6-8821-b34687a0bb43"
+        },
+        "code": {
+          "text": "klinische Untersuchung"
+        }
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:e5986988-1fb8-4e2f-956b-cdf34112021a",
+      "resource": {
+        "resourceType": "Procedure",
+        "status": "completed",
+        "subject": {
+          "reference": "urn:uuid:cf37773e-c584-41f6-8821-b34687a0bb43"
+        },
+        "code": {
+          "text": "Blutuntersuchung"
+        }
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:b2560af0-95a3-47ea-b86a-4f1f5020998b",
+      "resource": {
+        "resourceType": "Procedure",
+        "status": "completed",
+        "subject": {
+          "reference": "urn:uuid:cf37773e-c584-41f6-8821-b34687a0bb43"
+        },
+        "code": {
+          "text": "diabetologische Beratung"
+        }
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:e791a319-83f8-45e0-90ce-4414bb830a48",
+      "resource": {
+        "resourceType": "Procedure",
+        "status": "completed",
+        "subject": {
+          "reference": "urn:uuid:cf37773e-c584-41f6-8821-b34687a0bb43"
+        },
+        "code": {
+          "text": "Einleitung einer medikamentösen Therapie mit Metformin"
+        }
+      }
+    }
+  ]
+}

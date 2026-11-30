@@ -1,0 +1,28 @@
+  {
+    "patient": {
+      "first_name": "Karl",
+      "last_name": "Fischer",
+      "birth_date": "1948-02-09"
+    },
+    "conditions": [
+      {
+        "text": "chronic heart insufficiency",
+        "status": "confirmed"
+      }
+    ],
+    "observations": [
+      {
+        "text": "echocardiography showed a left ventricular ejection fraction of 35 %",
+        "value": 35,
+        "unit": "%"
+      }
+    ],
+    "procedures": [
+      {
+        "text": "echocardiography"
+      },
+      {
+        "text": "adjustment of heart failure medication"
+      }
+    ]
+  }

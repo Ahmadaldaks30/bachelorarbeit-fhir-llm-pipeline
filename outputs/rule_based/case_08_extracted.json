@@ -1,0 +1,10 @@
+{
+  "patient": {
+    "first_name": "Thomas",
+    "last_name": "Berger",
+    "birth_date": "1963-12-03"
+  },
+  "conditions": [],
+  "observations": [],
+  "procedures": []
+}

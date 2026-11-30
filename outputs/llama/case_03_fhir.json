@@ -1,0 +1,98 @@
+{
+  "resourceType": "Bundle",
+  "type": "collection",
+  "entry": [
+    {
+      "fullUrl": "urn:uuid:82a80c94-4f3f-407b-af21-450121e3b462",
+      "resource": {
+        "resourceType": "Patient",
+        "name": [
+          {
+            "family": "Müller",
+            "given": [
+              "Peter"
+            ]
+          }
+        ],
+        "birthDate": "1958-01-22"
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:cdc841d3-1384-461a-8446-a68510af823e",
+      "resource": {
+        "resourceType": "Condition",
+        "subject": {
+          "reference": "urn:uuid:82a80c94-4f3f-407b-af21-450121e3b462"
+        },
+        "verificationStatus": {
+          "coding": [
+            {
+              "system": "http://terminology.hl7.org/CodeSystem/condition-ver-status",
+              "code": "confirmed",
+              "display": "Confirmed"
+            }
+          ]
+        },
+        "code": {
+          "text": "bakterielle Pneumonie"
+        }
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:0db1f461-ac66-4500-b4af-7bdf5f693a84",
+      "resource": {
+        "resourceType": "Observation",
+        "status": "final",
+        "subject": {
+          "reference": "urn:uuid:82a80c94-4f3f-407b-af21-450121e3b462"
+        },
+        "code": {
+          "text": "Körpertemperatur"
+        },
+        "valueQuantity": {
+          "value": 39.1,
+          "unit": "°C"
+        }
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:e759b10e-d0d2-4aad-af0a-79792e4e4543",
+      "resource": {
+        "resourceType": "Procedure",
+        "status": "completed",
+        "subject": {
+          "reference": "urn:uuid:82a80c94-4f3f-407b-af21-450121e3b462"
+        },
+        "code": {
+          "text": "antibiotische Therapie mit Amoxicillin"
+        }
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:b0841ebd-9809-4321-89a4-4ec4ccb2280b",
+      "resource": {
+        "resourceType": "Procedure",
+        "status": "completed",
+        "subject": {
+          "reference": "urn:uuid:82a80c94-4f3f-407b-af21-450121e3b462"
+        },
+        "code": {
+          "text": "Röntgenuntersuchung des Thorax"
+        }
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:0806f743-3d7a-496a-ba57-7958858a29a3",
+      "resource": {
+        "resourceType": "Procedure",
+        "status": "completed",
+        "subject": {
+          "reference": "urn:uuid:82a80c94-4f3f-407b-af21-450121e3b462"
+        },
+        "code": {
+          "text": "Entlassung"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "resourceType": "Bundle",
+  "type": "collection",
+  "entry": [
+    {
+      "fullUrl": "urn:uuid:d5252e7f-69f0-4e79-9445-9574a96aa13b",
+      "resource": {
+        "resourceType": "Patient",
+        "name": [
+          {
+            "family": "Braun",
+            "given": [
+              "Michael"
+            ]
+          }
+        ],
+        "birthDate": "1968-02-17"
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:b4cb26dd-dc21-489c-a25f-f2d5cb79eca2",
+      "resource": {
+        "resourceType": "Procedure",
+        "status": "completed",
+        "subject": {
+          "reference": "urn:uuid:d5252e7f-69f0-4e79-9445-9574a96aa13b"
+        },
+        "code": {
+          "text": "Blutuntersuchung"
+        }
+      }
+    }
+  ]
+}

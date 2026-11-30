@@ -1,0 +1,20 @@
+{
+  "patient": {
+    "first_name": "Maria",
+    "last_name": "Hoffmann",
+    "birth_date": "1952-11-07"
+  },
+  "conditions": [],
+  "observations": [
+    {
+      "text": "Kreatinin",
+      "value": 2.3,
+      "unit": "mg/dl"
+    }
+  ],
+  "procedures": [
+    {
+      "text": "Blutuntersuchung"
+    }
+  ]
+}

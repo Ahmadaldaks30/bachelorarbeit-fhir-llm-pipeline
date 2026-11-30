@@ -1,0 +1,64 @@
+{
+  "resourceType": "Bundle",
+  "type": "collection",
+  "entry": [
+    {
+      "fullUrl": "urn:uuid:c413902e-23ab-47b5-b660-15e4041b4bf1",
+      "resource": {
+        "resourceType": "Patient",
+        "name": [
+          {
+            "family": "Wolf",
+            "given": [
+              "Stefan"
+            ]
+          }
+        ],
+        "birthDate": "1980-12-11"
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:581b514f-6ce6-43ae-98ba-a52d377dee12",
+      "resource": {
+        "resourceType": "Observation",
+        "status": "final",
+        "subject": {
+          "reference": "urn:uuid:c413902e-23ab-47b5-b660-15e4041b4bf1"
+        },
+        "code": {
+          "text": "Körpertemperatur"
+        },
+        "valueQuantity": {
+          "value": 39,
+          "unit": "°C"
+        }
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:5adbc5e4-389b-4b58-983a-ccd4156f4456",
+      "resource": {
+        "resourceType": "Procedure",
+        "status": "completed",
+        "subject": {
+          "reference": "urn:uuid:c413902e-23ab-47b5-b660-15e4041b4bf1"
+        },
+        "code": {
+          "text": "Blutuntersuchung"
+        }
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:0aeb4743-9e80-499a-be37-83015178c6cd",
+      "resource": {
+        "resourceType": "Procedure",
+        "status": "completed",
+        "subject": {
+          "reference": "urn:uuid:c413902e-23ab-47b5-b660-15e4041b4bf1"
+        },
+        "code": {
+          "text": "Medikamentöse Therapie mit Ceftriaxon"
+        }
+      }
+    }
+  ]
+}

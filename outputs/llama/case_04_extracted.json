@@ -1,0 +1,28 @@
+{
+  "patient": {
+    "first_name": "Maria",
+    "last_name": "Hoffmann",
+    "birth_date": "1952-11-07"
+  },
+  "conditions": [
+    {
+      "text": "chronische Niereninsuffizienz Stadium 3",
+      "status": "confirmed"
+    }
+  ],
+  "observations": [
+    {
+      "text": "Kreatininwert",
+      "value": 2.3,
+      "unit": "mg/dl"
+    }
+  ],
+  "procedures": [
+    {
+      "text": "Blutuntersuchung"
+    },
+    {
+      "text": "Anpassung der antihypertensiven Medikation"
+    }
+  ]
+}

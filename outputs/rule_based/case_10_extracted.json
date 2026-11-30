@@ -1,0 +1,14 @@
+{
+  "patient": {
+    "first_name": "Michael",
+    "last_name": "Braun",
+    "birth_date": "1968-02-17"
+  },
+  "conditions": [],
+  "observations": [],
+  "procedures": [
+    {
+      "text": "Blutuntersuchung"
+    }
+  ]
+}

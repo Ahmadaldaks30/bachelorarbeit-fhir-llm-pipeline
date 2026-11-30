@@ -1,0 +1,22 @@
+{
+  "patient": {
+    "first_name": "Karl",
+    "last_name": "Fischer",
+    "birth_date": "1948-02-09"
+  },
+  "conditions": [
+    {
+      "text": "chronische Herzinsuffizienz",
+      "status": "confirmed"
+    }
+  ],
+  "observations": [],
+  "procedures": [
+    {
+      "text": "Echokardiographie"
+    },
+    {
+      "text": "Anpassung der Herzinsuffizienzmedikation"
+    }
+  ]
+}

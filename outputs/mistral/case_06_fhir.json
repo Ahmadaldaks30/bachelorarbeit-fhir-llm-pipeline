@@ -1,0 +1,85 @@
+{
+  "resourceType": "Bundle",
+  "type": "collection",
+  "entry": [
+    {
+      "fullUrl": "urn:uuid:cdeaa96d-b901-4edc-974e-4ce5d986d2e9",
+      "resource": {
+        "resourceType": "Patient",
+        "name": [
+          {
+            "family": "Fischer",
+            "given": [
+              "Karl"
+            ]
+          }
+        ],
+        "birthDate": "1948-02-09"
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:6b4d3909-40fe-4017-bd79-a6c959f6f35b",
+      "resource": {
+        "resourceType": "Condition",
+        "subject": {
+          "reference": "urn:uuid:cdeaa96d-b901-4edc-974e-4ce5d986d2e9"
+        },
+        "verificationStatus": {
+          "coding": [
+            {
+              "system": "http://terminology.hl7.org/CodeSystem/condition-ver-status",
+              "code": "confirmed",
+              "display": "Confirmed"
+            }
+          ]
+        },
+        "code": {
+          "text": "chronic heart insufficiency"
+        }
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:9d7e9fe7-724a-463c-81dd-b6beba15424a",
+      "resource": {
+        "resourceType": "Observation",
+        "status": "final",
+        "subject": {
+          "reference": "urn:uuid:cdeaa96d-b901-4edc-974e-4ce5d986d2e9"
+        },
+        "code": {
+          "text": "echocardiography showed a left ventricular ejection fraction of 35 %"
+        },
+        "valueQuantity": {
+          "value": 35,
+          "unit": "%"
+        }
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:009ddd08-595b-4571-b8f1-c5bcf5869cc5",
+      "resource": {
+        "resourceType": "Procedure",
+        "status": "completed",
+        "subject": {
+          "reference": "urn:uuid:cdeaa96d-b901-4edc-974e-4ce5d986d2e9"
+        },
+        "code": {
+          "text": "echocardiography"
+        }
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:bbdabe5e-1b6d-421b-9d1d-3fb4415c250f",
+      "resource": {
+        "resourceType": "Procedure",
+        "status": "completed",
+        "subject": {
+          "reference": "urn:uuid:cdeaa96d-b901-4edc-974e-4ce5d986d2e9"
+        },
+        "code": {
+          "text": "adjustment of heart failure medication"
+        }
+      }
+    }
+  ]
+}

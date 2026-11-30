@@ -1,0 +1,21 @@
+{
+  "patient": {
+    "first_name": "Sabine",
+    "last_name": "Krüger",
+    "birth_date": "1959-06-14"
+  },
+  "conditions": [
+    {
+      "text": "Chronisch obstruktive Lungenerkrankung",
+      "status": "confirmed"
+    }
+  ],
+  "observations": [
+    {
+      "text": "Sauerstoffsättigung",
+      "value": 89,
+      "unit": "%"
+    }
+  ],
+  "procedures": []
+}

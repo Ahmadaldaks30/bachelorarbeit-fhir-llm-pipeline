@@ -1,0 +1,85 @@
+{
+  "resourceType": "Bundle",
+  "type": "collection",
+  "entry": [
+    {
+      "fullUrl": "urn:uuid:fdce4cf7-723c-4dd2-909b-05fe426d03aa",
+      "resource": {
+        "resourceType": "Patient",
+        "name": [
+          {
+            "family": "Weber",
+            "given": [
+              "Lukas"
+            ]
+          }
+        ],
+        "birthDate": "1992-04-15"
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:7b1a9aaa-f49c-45dc-8ade-cb0e8ec6d068",
+      "resource": {
+        "resourceType": "Condition",
+        "subject": {
+          "reference": "urn:uuid:fdce4cf7-723c-4dd2-909b-05fe426d03aa"
+        },
+        "verificationStatus": {
+          "coding": [
+            {
+              "system": "http://terminology.hl7.org/CodeSystem/condition-ver-status",
+              "code": "confirmed",
+              "display": "Confirmed"
+            }
+          ]
+        },
+        "code": {
+          "text": "Asthma bronchiale"
+        }
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:59c59726-5bd3-482d-8f3a-e067a3fd0bf1",
+      "resource": {
+        "resourceType": "Observation",
+        "status": "final",
+        "subject": {
+          "reference": "urn:uuid:fdce4cf7-723c-4dd2-909b-05fe426d03aa"
+        },
+        "code": {
+          "text": "Sauerstoffsättigung"
+        },
+        "valueQuantity": {
+          "value": 92,
+          "unit": "%"
+        }
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:1c6e5595-2674-4975-95f4-a136238575ca",
+      "resource": {
+        "resourceType": "Procedure",
+        "status": "completed",
+        "subject": {
+          "reference": "urn:uuid:fdce4cf7-723c-4dd2-909b-05fe426d03aa"
+        },
+        "code": {
+          "text": "Inhalationstherapie mit Salbutamol"
+        }
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:ec30c7d3-45bb-48ad-8600-168543a9168d",
+      "resource": {
+        "resourceType": "Procedure",
+        "status": "completed",
+        "subject": {
+          "reference": "urn:uuid:fdce4cf7-723c-4dd2-909b-05fe426d03aa"
+        },
+        "code": {
+          "text": "Lungenfunktionsprüfung"
+        }
+      }
+    }
+  ]
+}

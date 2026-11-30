@@ -1,0 +1,28 @@
+{
+  "patient": {
+    "first_name": "Lukas",
+    "last_name": "Weber",
+    "birth_date": "1992-04-15"
+  },
+  "conditions": [
+    {
+      "text": "Asthma bronchiale",
+      "status": "confirmed"
+    }
+  ],
+  "observations": [
+    {
+      "text": "Sauerstoffsättigung",
+      "value": 92,
+      "unit": "%"
+    }
+  ],
+  "procedures": [
+    {
+      "text": "Inhalationstherapie mit Salbutamol"
+    },
+    {
+      "text": "Lungenfunktionsprüfung"
+    }
+  ]
+}

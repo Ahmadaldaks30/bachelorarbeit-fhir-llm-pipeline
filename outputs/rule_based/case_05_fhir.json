@@ -1,0 +1,59 @@
+{
+  "resourceType": "Bundle",
+  "type": "collection",
+  "entry": [
+    {
+      "fullUrl": "urn:uuid:af489445-cc8e-4bef-99b2-e4893bcf0048",
+      "resource": {
+        "resourceType": "Patient",
+        "name": [
+          {
+            "family": "Weber",
+            "given": [
+              "Lukas"
+            ]
+          }
+        ],
+        "birthDate": "1992-04-15"
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:837225b1-2008-4bf8-9471-27fa02b17e4d",
+      "resource": {
+        "resourceType": "Condition",
+        "subject": {
+          "reference": "urn:uuid:af489445-cc8e-4bef-99b2-e4893bcf0048"
+        },
+        "verificationStatus": {
+          "coding": [
+            {
+              "system": "http://terminology.hl7.org/CodeSystem/condition-ver-status",
+              "code": "confirmed",
+              "display": "Confirmed"
+            }
+          ]
+        },
+        "code": {
+          "text": "Asthma bronchiale"
+        }
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:ab17f664-dd35-4a7c-9a3a-7a88f7397d28",
+      "resource": {
+        "resourceType": "Observation",
+        "status": "final",
+        "subject": {
+          "reference": "urn:uuid:af489445-cc8e-4bef-99b2-e4893bcf0048"
+        },
+        "code": {
+          "text": "Sauerstoffsättigung"
+        },
+        "valueQuantity": {
+          "value": 92,
+          "unit": "%"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,85 @@
+{
+  "resourceType": "Bundle",
+  "type": "collection",
+  "entry": [
+    {
+      "fullUrl": "urn:uuid:1dffa48c-e2ef-4e93-a3a9-d06574bf295d",
+      "resource": {
+        "resourceType": "Patient",
+        "name": [
+          {
+            "family": "Krüger",
+            "given": [
+              "Sabine"
+            ]
+          }
+        ],
+        "birthDate": "1959-06-14"
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:ea975645-3a30-49a4-bf40-a66edfd8e415",
+      "resource": {
+        "resourceType": "Condition",
+        "subject": {
+          "reference": "urn:uuid:1dffa48c-e2ef-4e93-a3a9-d06574bf295d"
+        },
+        "verificationStatus": {
+          "coding": [
+            {
+              "system": "http://terminology.hl7.org/CodeSystem/condition-ver-status",
+              "code": "confirmed",
+              "display": "Confirmed"
+            }
+          ]
+        },
+        "code": {
+          "text": "chronisch obstruktive Lungenerkrankung (COPD)"
+        }
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:aad0d973-db71-407e-8dee-1097e38ae471",
+      "resource": {
+        "resourceType": "Observation",
+        "status": "final",
+        "subject": {
+          "reference": "urn:uuid:1dffa48c-e2ef-4e93-a3a9-d06574bf295d"
+        },
+        "code": {
+          "text": "Sauerstoffsättigung"
+        },
+        "valueQuantity": {
+          "value": 89,
+          "unit": "%"
+        }
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:1ac426b6-e9fb-4914-b7c6-c247a1d337d2",
+      "resource": {
+        "resourceType": "Procedure",
+        "status": "completed",
+        "subject": {
+          "reference": "urn:uuid:1dffa48c-e2ef-4e93-a3a9-d06574bf295d"
+        },
+        "code": {
+          "text": "Inhalationstherapie mit Tiotropium"
+        }
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:21d58270-3d2f-46a6-b58b-8037a5313b9f",
+      "resource": {
+        "resourceType": "Procedure",
+        "status": "completed",
+        "subject": {
+          "reference": "urn:uuid:1dffa48c-e2ef-4e93-a3a9-d06574bf295d"
+        },
+        "code": {
+          "text": "Sauerstofftherapie"
+        }
+      }
+    }
+  ]
+}

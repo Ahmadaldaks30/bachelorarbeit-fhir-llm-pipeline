@@ -1,0 +1,22 @@
+{
+  "patient": {
+    "first_name": "Julia",
+    "last_name": "Wagner",
+    "birth_date": "1975-08-21"
+  },
+  "conditions": [
+    {
+      "text": "maligner Melanom der linken Schulter",
+      "status": "confirmed"
+    }
+  ],
+  "observations": [],
+  "procedures": [
+    {
+      "text": "vollständige chirurgische Exzision des Tumors"
+    },
+    {
+      "text": "histopathologische Untersuchung"
+    }
+  ]
+}

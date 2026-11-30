@@ -1,0 +1,19 @@
+{
+  "patient": {
+    "first_name": "Maria",
+    "last_name": "Klein",
+    "birth_date": "1971-04-02"
+  },
+  "conditions": [
+    {
+      "text": "akute Cholezystitis",
+      "status": "confirmed"
+    }
+  ],
+  "observations": [],
+  "procedures": [
+    {
+      "text": "laparoskopische Cholezystektomie"
+    }
+  ]
+}

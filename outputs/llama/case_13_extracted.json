@@ -1,0 +1,28 @@
+{
+  "patient": {
+    "first_name": "Thomas",
+    "last_name": "Richter",
+    "birth_date": "1960-09-18"
+  },
+  "conditions": [
+    {
+      "text": "akuter Myokardinfarkt",
+      "status": "confirmed"
+    }
+  ],
+  "observations": [
+    {
+      "text": "Troponin",
+      "value": 2.4,
+      "unit": "ng/ml"
+    }
+  ],
+  "procedures": [
+    {
+      "text": "Koronarangiographie"
+    },
+    {
+      "text": "Implantation eines Koronarstents"
+    }
+  ]
+}

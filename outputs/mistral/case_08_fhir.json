@@ -1,0 +1,72 @@
+{
+  "resourceType": "Bundle",
+  "type": "collection",
+  "entry": [
+    {
+      "fullUrl": "urn:uuid:dd6d42b5-ad13-4ca4-84ea-d80548e372bb",
+      "resource": {
+        "resourceType": "Patient",
+        "name": [
+          {
+            "family": "Berger",
+            "given": [
+              "Thomas"
+            ]
+          }
+        ],
+        "birthDate": "1963-12-03"
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:9ab00ac2-e575-49d9-8558-15c8c6fbd438",
+      "resource": {
+        "resourceType": "Condition",
+        "subject": {
+          "reference": "urn:uuid:dd6d42b5-ad13-4ca4-84ea-d80548e372bb"
+        },
+        "verificationStatus": {
+          "coding": [
+            {
+              "system": "http://terminology.hl7.org/CodeSystem/condition-ver-status",
+              "code": "confirmed",
+              "display": "Confirmed"
+            }
+          ]
+        },
+        "code": {
+          "text": "hepatozelluläres Karzinom"
+        }
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:3aa53368-ec24-4f07-a48e-114141454304",
+      "resource": {
+        "resourceType": "Observation",
+        "status": "final",
+        "subject": {
+          "reference": "urn:uuid:dd6d42b5-ad13-4ca4-84ea-d80548e372bb"
+        },
+        "code": {
+          "text": "Läsion im Segment VIII mit Durchmesser von 28 mm"
+        },
+        "valueQuantity": {
+          "value": 28,
+          "unit": "mm"
+        }
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:226499cc-0251-4523-98ad-220bd82c1297",
+      "resource": {
+        "resourceType": "Procedure",
+        "status": "completed",
+        "subject": {
+          "reference": "urn:uuid:dd6d42b5-ad13-4ca4-84ea-d80548e372bb"
+        },
+        "code": {
+          "text": "transarterielle Chemoembolisation (TACE)"
+        }
+      }
+    }
+  ]
+}

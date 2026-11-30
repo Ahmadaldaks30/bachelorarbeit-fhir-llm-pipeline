@@ -1,0 +1,72 @@
+{
+  "resourceType": "Bundle",
+  "type": "collection",
+  "entry": [
+    {
+      "fullUrl": "urn:uuid:51685e42-4855-4a2e-982b-f7f2c0ce6705",
+      "resource": {
+        "resourceType": "Patient",
+        "name": [
+          {
+            "family": "Klein",
+            "given": [
+              "Maria"
+            ]
+          }
+        ],
+        "birthDate": "1971-04-02"
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:31335913-b238-449b-990c-3025d3662aa6",
+      "resource": {
+        "resourceType": "Condition",
+        "subject": {
+          "reference": "urn:uuid:51685e42-4855-4a2e-982b-f7f2c0ce6705"
+        },
+        "verificationStatus": {
+          "coding": [
+            {
+              "system": "http://terminology.hl7.org/CodeSystem/condition-ver-status",
+              "code": "confirmed",
+              "display": "Confirmed"
+            }
+          ]
+        },
+        "code": {
+          "text": "akute Cholezystitis"
+        }
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:48f5a55f-aeda-4319-98dd-292f14d5bd0a",
+      "resource": {
+        "resourceType": "Observation",
+        "status": "final",
+        "subject": {
+          "reference": "urn:uuid:51685e42-4855-4a2e-982b-f7f2c0ce6705"
+        },
+        "code": {
+          "text": "Gallenblasenwanddicke"
+        },
+        "valueQuantity": {
+          "value": 5,
+          "unit": "mm"
+        }
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:545ea549-9eb9-4844-bc90-50b9a2f2a22d",
+      "resource": {
+        "resourceType": "Procedure",
+        "status": "completed",
+        "subject": {
+          "reference": "urn:uuid:51685e42-4855-4a2e-982b-f7f2c0ce6705"
+        },
+        "code": {
+          "text": "laparoskopische Cholezystektomie"
+        }
+      }
+    }
+  ]
+}

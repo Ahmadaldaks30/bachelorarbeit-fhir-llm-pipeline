@@ -1,0 +1,31 @@
+{
+  "patient": {
+    "first_name": "Peter",
+    "last_name": "Müller",
+    "birth_date": "1958-01-22"
+  },
+  "conditions": [
+    {
+      "text": "bakterielle Pneumonie",
+      "status": "confirmed"
+    }
+  ],
+  "observations": [
+    {
+      "text": "Körpertemperatur",
+      "value": 39.1,
+      "unit": "°C"
+    }
+  ],
+  "procedures": [
+    {
+      "text": "antibiotische Therapie mit Amoxicillin"
+    },
+    {
+      "text": "Röntgenuntersuchung des Thorax"
+    },
+    {
+      "text": "Entlassung"
+    }
+  ]
+}

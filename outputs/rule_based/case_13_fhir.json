@@ -1,0 +1,55 @@
+{
+  "resourceType": "Bundle",
+  "type": "collection",
+  "entry": [
+    {
+      "fullUrl": "urn:uuid:211325ed-bf55-46d7-b8c7-15b8bcc55d5f",
+      "resource": {
+        "resourceType": "Patient",
+        "name": [
+          {
+            "family": "Richter",
+            "given": [
+              "Thomas"
+            ]
+          }
+        ],
+        "birthDate": "1960-09-18"
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:e80abe65-2fd7-48e1-9901-98c9f9a416d5",
+      "resource": {
+        "resourceType": "Condition",
+        "subject": {
+          "reference": "urn:uuid:211325ed-bf55-46d7-b8c7-15b8bcc55d5f"
+        },
+        "verificationStatus": {
+          "coding": [
+            {
+              "system": "http://terminology.hl7.org/CodeSystem/condition-ver-status",
+              "code": "confirmed",
+              "display": "Confirmed"
+            }
+          ]
+        },
+        "code": {
+          "text": "Akuter Myokardinfarkt"
+        }
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:f6ddc729-ea61-4b73-ae98-9ccc4c3028f8",
+      "resource": {
+        "resourceType": "Procedure",
+        "status": "completed",
+        "subject": {
+          "reference": "urn:uuid:211325ed-bf55-46d7-b8c7-15b8bcc55d5f"
+        },
+        "code": {
+          "text": "Elektrokardiographie"
+        }
+      }
+    }
+  ]
+}

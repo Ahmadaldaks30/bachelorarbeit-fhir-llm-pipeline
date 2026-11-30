@@ -1,0 +1,98 @@
+{
+  "resourceType": "Bundle",
+  "type": "collection",
+  "entry": [
+    {
+      "fullUrl": "urn:uuid:06db3420-5321-4de7-aca0-506694779ccc",
+      "resource": {
+        "resourceType": "Patient",
+        "name": [
+          {
+            "family": "Braun",
+            "given": [
+              "Michael"
+            ]
+          }
+        ],
+        "birthDate": "1968-02-17"
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:cb15dd62-16bf-4a15-b302-7c0431cd6c02",
+      "resource": {
+        "resourceType": "Condition",
+        "subject": {
+          "reference": "urn:uuid:06db3420-5321-4de7-aca0-506694779ccc"
+        },
+        "verificationStatus": {
+          "coding": [
+            {
+              "system": "http://terminology.hl7.org/CodeSystem/condition-ver-status",
+              "code": "confirmed",
+              "display": "Confirmed"
+            }
+          ]
+        },
+        "code": {
+          "text": "chronische Hepatitis-C-Infektion"
+        }
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:9b4edb40-4f65-4fb7-b14a-74684bd83e22",
+      "resource": {
+        "resourceType": "Observation",
+        "status": "final",
+        "subject": {
+          "reference": "urn:uuid:06db3420-5321-4de7-aca0-506694779ccc"
+        },
+        "code": {
+          "text": "ALT-Wert"
+        },
+        "valueQuantity": {
+          "value": 125.0,
+          "unit": "U/l"
+        }
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:36e10454-80d7-42b2-8c36-46c3960406ac",
+      "resource": {
+        "resourceType": "Procedure",
+        "status": "completed",
+        "subject": {
+          "reference": "urn:uuid:06db3420-5321-4de7-aca0-506694779ccc"
+        },
+        "code": {
+          "text": "antivirale Therapie"
+        }
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:af23750b-850b-4307-ac2e-509a7375a900",
+      "resource": {
+        "resourceType": "Procedure",
+        "status": "completed",
+        "subject": {
+          "reference": "urn:uuid:06db3420-5321-4de7-aca0-506694779ccc"
+        },
+        "code": {
+          "text": "Laboruntersuchung"
+        }
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:1a31e231-354b-4432-bb28-9b69843b056a",
+      "resource": {
+        "resourceType": "Procedure",
+        "status": "completed",
+        "subject": {
+          "reference": "urn:uuid:06db3420-5321-4de7-aca0-506694779ccc"
+        },
+        "code": {
+          "text": "Blutdruckmessung"
+        }
+      }
+    }
+  ]
+}

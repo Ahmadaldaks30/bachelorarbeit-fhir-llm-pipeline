@@ -1,0 +1,31 @@
+{
+  "patient": {
+    "first_name": "Michael",
+    "last_name": "Braun",
+    "birth_date": "1968-02-17"
+  },
+  "conditions": [
+    {
+      "text": "chronische Hepatitis-C-Infektion",
+      "status": "confirmed"
+    }
+  ],
+  "observations": [
+    {
+      "text": "ALT-Wert",
+      "value": 125.0,
+      "unit": "U/l"
+    }
+  ],
+  "procedures": [
+    {
+      "text": "antivirale Therapie"
+    },
+    {
+      "text": "Laboruntersuchung"
+    },
+    {
+      "text": "Blutdruckmessung"
+    }
+  ]
+}

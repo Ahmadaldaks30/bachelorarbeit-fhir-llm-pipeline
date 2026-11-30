@@ -1,0 +1,19 @@
+{
+  "patient": {
+    "first_name": "Petra",
+    "last_name": "Neumann",
+    "birth_date": "1956-05-05"
+  },
+  "conditions": [
+    {
+      "text": "Leberzirrhose",
+      "status": "confirmed"
+    }
+  ],
+  "observations": [],
+  "procedures": [
+    {
+      "text": "Sonographie"
+    }
+  ]
+}

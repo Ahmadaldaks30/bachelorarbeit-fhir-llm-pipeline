@@ -1,0 +1,72 @@
+{
+  "resourceType": "Bundle",
+  "type": "collection",
+  "entry": [
+    {
+      "fullUrl": "urn:uuid:0d83ae87-80ac-495f-bc5c-0e03ed153fb8",
+      "resource": {
+        "resourceType": "Patient",
+        "name": [
+          {
+            "family": "Wagner",
+            "given": [
+              "Julia"
+            ]
+          }
+        ],
+        "birthDate": "1975-08-21"
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:a09a254b-cea6-405e-be82-6fb52dab8607",
+      "resource": {
+        "resourceType": "Condition",
+        "subject": {
+          "reference": "urn:uuid:0d83ae87-80ac-495f-bc5c-0e03ed153fb8"
+        },
+        "verificationStatus": {
+          "coding": [
+            {
+              "system": "http://terminology.hl7.org/CodeSystem/condition-ver-status",
+              "code": "confirmed",
+              "display": "Confirmed"
+            }
+          ]
+        },
+        "code": {
+          "text": "maligner Melanom der linken Schulter"
+        }
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:25d17507-f0de-48e6-9f82-4c3477b86805",
+      "resource": {
+        "resourceType": "Observation",
+        "status": "final",
+        "subject": {
+          "reference": "urn:uuid:0d83ae87-80ac-495f-bc5c-0e03ed153fb8"
+        },
+        "code": {
+          "text": "Tumordicke"
+        },
+        "valueQuantity": {
+          "value": 2.1,
+          "unit": "mm"
+        }
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:8fe1d129-932b-43ee-ade2-bfb4a415802c",
+      "resource": {
+        "resourceType": "Procedure",
+        "status": "completed",
+        "subject": {
+          "reference": "urn:uuid:0d83ae87-80ac-495f-bc5c-0e03ed153fb8"
+        },
+        "code": {
+          "text": "chirurgische Exzision des Tumors"
+        }
+      }
+    }
+  ]
+}

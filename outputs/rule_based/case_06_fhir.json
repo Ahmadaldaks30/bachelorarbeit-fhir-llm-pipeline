@@ -1,0 +1,42 @@
+{
+  "resourceType": "Bundle",
+  "type": "collection",
+  "entry": [
+    {
+      "fullUrl": "urn:uuid:352c87d4-f5c0-4f77-bdfd-0eaa2a3e9520",
+      "resource": {
+        "resourceType": "Patient",
+        "name": [
+          {
+            "family": "Fischer",
+            "given": [
+              "Karl"
+            ]
+          }
+        ],
+        "birthDate": "1948-02-09"
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:f8c03c32-7e8b-4d9d-afb7-1600a519469a",
+      "resource": {
+        "resourceType": "Condition",
+        "subject": {
+          "reference": "urn:uuid:352c87d4-f5c0-4f77-bdfd-0eaa2a3e9520"
+        },
+        "verificationStatus": {
+          "coding": [
+            {
+              "system": "http://terminology.hl7.org/CodeSystem/condition-ver-status",
+              "code": "confirmed",
+              "display": "Confirmed"
+            }
+          ]
+        },
+        "code": {
+          "text": "Chronische Herzinsuffizienz"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,85 @@
+{
+  "resourceType": "Bundle",
+  "type": "collection",
+  "entry": [
+    {
+      "fullUrl": "urn:uuid:47ebdead-ca0d-4663-a932-b636037d3935",
+      "resource": {
+        "resourceType": "Patient",
+        "name": [
+          {
+            "family": "Hoffmann",
+            "given": [
+              "Andreas"
+            ]
+          }
+        ],
+        "birthDate": "1954-01-28"
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:8c7363ca-6aa6-442a-b613-da4252ae6b08",
+      "resource": {
+        "resourceType": "Condition",
+        "subject": {
+          "reference": "urn:uuid:47ebdead-ca0d-4663-a932-b636037d3935"
+        },
+        "verificationStatus": {
+          "coding": [
+            {
+              "system": "http://terminology.hl7.org/CodeSystem/condition-ver-status",
+              "code": "confirmed",
+              "display": "Confirmed"
+            }
+          ]
+        },
+        "code": {
+          "text": "Vorhofflimmern"
+        }
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:cad7c0de-a09a-4e98-9e96-6ce6ea842beb",
+      "resource": {
+        "resourceType": "Observation",
+        "status": "final",
+        "subject": {
+          "reference": "urn:uuid:47ebdead-ca0d-4663-a932-b636037d3935"
+        },
+        "code": {
+          "text": "Herzfrequenz"
+        },
+        "valueQuantity": {
+          "value": 130,
+          "unit": "Schläge pro Minute"
+        }
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:e3405a87-38be-49ee-86c6-8cb357f7bdd5",
+      "resource": {
+        "resourceType": "Procedure",
+        "status": "completed",
+        "subject": {
+          "reference": "urn:uuid:47ebdead-ca0d-4663-a932-b636037d3935"
+        },
+        "code": {
+          "text": "EKG"
+        }
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:71dfe576-c047-4a7e-899c-5527daa2f81c",
+      "resource": {
+        "resourceType": "Procedure",
+        "status": "completed",
+        "subject": {
+          "reference": "urn:uuid:47ebdead-ca0d-4663-a932-b636037d3935"
+        },
+        "code": {
+          "text": "medikamentöse Frequenzkontrolle mit Bisoprolol"
+        }
+      }
+    }
+  ]
+}

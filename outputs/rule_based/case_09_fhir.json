@@ -1,0 +1,21 @@
+{
+  "resourceType": "Bundle",
+  "type": "collection",
+  "entry": [
+    {
+      "fullUrl": "urn:uuid:4ef1e3fb-bb82-48a4-8450-f66327002b0f",
+      "resource": {
+        "resourceType": "Patient",
+        "name": [
+          {
+            "family": "Wagner",
+            "given": [
+              "Julia"
+            ]
+          }
+        ],
+        "birthDate": "1975-08-21"
+      }
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "resourceType": "Bundle",
+  "type": "collection",
+  "entry": [
+    {
+      "fullUrl": "urn:uuid:fff86a0e-bfe4-44c1-abcc-2e4bfde84a35",
+      "resource": {
+        "resourceType": "Patient",
+        "name": [
+          {
+            "family": "Berger",
+            "given": [
+              "Thomas"
+            ]
+          }
+        ],
+        "birthDate": "1963-12-03"
+      }
+    }
+  ]
+}

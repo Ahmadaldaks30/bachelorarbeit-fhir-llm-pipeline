@@ -1,0 +1,19 @@
+{
+  "patient": {
+    "first_name": "Thomas",
+    "last_name": "Richter",
+    "birth_date": "1960-09-18"
+  },
+  "conditions": [
+    {
+      "text": "Akuter Myokardinfarkt",
+      "status": "confirmed"
+    }
+  ],
+  "observations": [],
+  "procedures": [
+    {
+      "text": "Elektrokardiographie"
+    }
+  ]
+}

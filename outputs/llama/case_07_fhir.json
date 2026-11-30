@@ -1,0 +1,111 @@
+{
+  "resourceType": "Bundle",
+  "type": "collection",
+  "entry": [
+    {
+      "fullUrl": "urn:uuid:9ffb3502-1dbf-4a44-afda-054fc6d43ba4",
+      "resource": {
+        "resourceType": "Patient",
+        "name": [
+          {
+            "family": "Krüger",
+            "given": [
+              "Sabine"
+            ]
+          }
+        ],
+        "birthDate": "1959-06-14"
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:dcf8b410-13a1-4709-8ec8-0c35b8be3bbb",
+      "resource": {
+        "resourceType": "Condition",
+        "subject": {
+          "reference": "urn:uuid:9ffb3502-1dbf-4a44-afda-054fc6d43ba4"
+        },
+        "verificationStatus": {
+          "coding": [
+            {
+              "system": "http://terminology.hl7.org/CodeSystem/condition-ver-status",
+              "code": "confirmed",
+              "display": "Confirmed"
+            }
+          ]
+        },
+        "code": {
+          "text": "chronisch obstruktive Lungenerkrankung (COPD)"
+        }
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:a5f23e79-e198-435f-bc57-fbef62d72681",
+      "resource": {
+        "resourceType": "Observation",
+        "status": "final",
+        "subject": {
+          "reference": "urn:uuid:9ffb3502-1dbf-4a44-afda-054fc6d43ba4"
+        },
+        "code": {
+          "text": "Sauerstoffsättigung"
+        },
+        "valueQuantity": {
+          "value": 89,
+          "unit": "%"
+        }
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:8cbbe03e-3f37-4bc3-badd-6a4bbb7a37c0",
+      "resource": {
+        "resourceType": "Procedure",
+        "status": "completed",
+        "subject": {
+          "reference": "urn:uuid:9ffb3502-1dbf-4a44-afda-054fc6d43ba4"
+        },
+        "code": {
+          "text": "klinische Untersuchung"
+        }
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:66472ca2-cf1a-487d-a6f3-6b57bc1188db",
+      "resource": {
+        "resourceType": "Procedure",
+        "status": "completed",
+        "subject": {
+          "reference": "urn:uuid:9ffb3502-1dbf-4a44-afda-054fc6d43ba4"
+        },
+        "code": {
+          "text": "Lungenfunktionsprüfung"
+        }
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:dd5ee286-8ebe-423a-8521-6463d67ffc47",
+      "resource": {
+        "resourceType": "Procedure",
+        "status": "completed",
+        "subject": {
+          "reference": "urn:uuid:9ffb3502-1dbf-4a44-afda-054fc6d43ba4"
+        },
+        "code": {
+          "text": "Inhalationstherapie mit Tiotropium"
+        }
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:3d460a9f-f31e-4cf1-9268-082e42861f76",
+      "resource": {
+        "resourceType": "Procedure",
+        "status": "completed",
+        "subject": {
+          "reference": "urn:uuid:9ffb3502-1dbf-4a44-afda-054fc6d43ba4"
+        },
+        "code": {
+          "text": "Sauerstofftherapie"
+        }
+      }
+    }
+  ]
+}

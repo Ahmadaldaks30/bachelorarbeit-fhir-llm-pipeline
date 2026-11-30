@@ -1,0 +1,85 @@
+{
+  "resourceType": "Bundle",
+  "type": "collection",
+  "entry": [
+    {
+      "fullUrl": "urn:uuid:818b13a0-a3ff-4775-a081-1878f1537903",
+      "resource": {
+        "resourceType": "Patient",
+        "name": [
+          {
+            "family": "Neumann",
+            "given": [
+              "Petra"
+            ]
+          }
+        ],
+        "birthDate": "1956-05-05"
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:ce65a6a7-9f14-4c2c-878d-0dfb3dccc57b",
+      "resource": {
+        "resourceType": "Condition",
+        "subject": {
+          "reference": "urn:uuid:818b13a0-a3ff-4775-a081-1878f1537903"
+        },
+        "verificationStatus": {
+          "coding": [
+            {
+              "system": "http://terminology.hl7.org/CodeSystem/condition-ver-status",
+              "code": "confirmed",
+              "display": "Confirmed"
+            }
+          ]
+        },
+        "code": {
+          "text": "Leberzirrhose"
+        }
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:2fd664b0-47c5-47e4-929d-762440fd18aa",
+      "resource": {
+        "resourceType": "Observation",
+        "status": "final",
+        "subject": {
+          "reference": "urn:uuid:818b13a0-a3ff-4775-a081-1878f1537903"
+        },
+        "code": {
+          "text": "Bilirubinwert"
+        },
+        "valueQuantity": {
+          "value": 3.2,
+          "unit": "mg/dl"
+        }
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:f59600fa-5ad2-4eef-a955-49f9d0c20a29",
+      "resource": {
+        "resourceType": "Procedure",
+        "status": "completed",
+        "subject": {
+          "reference": "urn:uuid:818b13a0-a3ff-4775-a081-1878f1537903"
+        },
+        "code": {
+          "text": "Sonographie"
+        }
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:661ef706-e82e-40e8-a270-da8c22c57f11",
+      "resource": {
+        "resourceType": "Procedure",
+        "status": "completed",
+        "subject": {
+          "reference": "urn:uuid:818b13a0-a3ff-4775-a081-1878f1537903"
+        },
+        "code": {
+          "text": "therapeutische Aszitespunktion"
+        }
+      }
+    }
+  ]
+}

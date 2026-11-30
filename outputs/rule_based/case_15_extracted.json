@@ -1,0 +1,23 @@
+{
+  "patient": {
+    "first_name": "Stefan",
+    "last_name": "Wolf",
+    "birth_date": "1980-12-11"
+  },
+  "conditions": [],
+  "observations": [
+    {
+      "text": "Körpertemperatur",
+      "value": 39,
+      "unit": "°C"
+    }
+  ],
+  "procedures": [
+    {
+      "text": "Blutuntersuchung"
+    },
+    {
+      "text": "Medikamentöse Therapie mit Ceftriaxon"
+    }
+  ]
+}

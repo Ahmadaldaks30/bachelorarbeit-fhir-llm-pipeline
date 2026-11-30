@@ -1,0 +1,85 @@
+{
+  "resourceType": "Bundle",
+  "type": "collection",
+  "entry": [
+    {
+      "fullUrl": "urn:uuid:fa0d44c3-f781-46fe-a012-c52a24a8a62c",
+      "resource": {
+        "resourceType": "Patient",
+        "name": [
+          {
+            "family": "Müller",
+            "given": [
+              "Peter"
+            ]
+          }
+        ],
+        "birthDate": "1958-01-22"
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:efc7859a-8c75-4216-8e00-3397ecced2cf",
+      "resource": {
+        "resourceType": "Condition",
+        "subject": {
+          "reference": "urn:uuid:fa0d44c3-f781-46fe-a012-c52a24a8a62c"
+        },
+        "verificationStatus": {
+          "coding": [
+            {
+              "system": "http://terminology.hl7.org/CodeSystem/condition-ver-status",
+              "code": "confirmed",
+              "display": "Confirmed"
+            }
+          ]
+        },
+        "code": {
+          "text": "Bakterielle Pneumonie"
+        }
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:43330111-ecc2-44d7-a269-15e3d9507a9f",
+      "resource": {
+        "resourceType": "Observation",
+        "status": "final",
+        "subject": {
+          "reference": "urn:uuid:fa0d44c3-f781-46fe-a012-c52a24a8a62c"
+        },
+        "code": {
+          "text": "Körpertemperatur"
+        },
+        "valueQuantity": {
+          "value": 39.1,
+          "unit": "°C"
+        }
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:89ad9c36-c5d8-4aef-9dc5-09c53c0a936d",
+      "resource": {
+        "resourceType": "Procedure",
+        "status": "completed",
+        "subject": {
+          "reference": "urn:uuid:fa0d44c3-f781-46fe-a012-c52a24a8a62c"
+        },
+        "code": {
+          "text": "Röntgenuntersuchung des Thorax"
+        }
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:a8186245-1808-4cbf-a1bf-210f8dcf25d3",
+      "resource": {
+        "resourceType": "Procedure",
+        "status": "completed",
+        "subject": {
+          "reference": "urn:uuid:fa0d44c3-f781-46fe-a012-c52a24a8a62c"
+        },
+        "code": {
+          "text": "Medikamentöse Therapie mit Amoxicillin"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,115 @@
+{
+  "resourceType": "Bundle",
+  "type": "collection",
+  "entry": [
+    {
+      "fullUrl": "urn:uuid:4610e8a5-30a2-429d-9a02-34546a8340d8",
+      "resource": {
+        "resourceType": "Patient",
+        "name": [
+          {
+            "family": "Schneider",
+            "given": [
+              "Anna"
+            ]
+          }
+        ],
+        "birthDate": "1965-09-18"
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:be0fd2f0-ae31-4020-bf00-7d318ace5000",
+      "resource": {
+        "resourceType": "Condition",
+        "subject": {
+          "reference": "urn:uuid:4610e8a5-30a2-429d-9a02-34546a8340d8"
+        },
+        "verificationStatus": {
+          "coding": [
+            {
+              "system": "http://terminology.hl7.org/CodeSystem/condition-ver-status",
+              "code": "confirmed",
+              "display": "Confirmed"
+            }
+          ]
+        },
+        "code": {
+          "text": "arterielle Hypertonie"
+        }
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:e053809f-2818-4d93-a026-fd6702bc8580",
+      "resource": {
+        "resourceType": "Observation",
+        "status": "final",
+        "subject": {
+          "reference": "urn:uuid:4610e8a5-30a2-429d-9a02-34546a8340d8"
+        },
+        "code": {
+          "text": "Blutdruck"
+        },
+        "valueQuantity": {
+          "value": 175,
+          "unit": "mmHg"
+        }
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:efe07f23-d8c2-419e-90ab-6b2a93574970",
+      "resource": {
+        "resourceType": "Observation",
+        "status": "final",
+        "subject": {
+          "reference": "urn:uuid:4610e8a5-30a2-429d-9a02-34546a8340d8"
+        },
+        "code": {
+          "text": "Blutdruck"
+        },
+        "valueQuantity": {
+          "value": 100,
+          "unit": "mmHg"
+        }
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:97184d34-cea2-4b91-8333-46190fbe7585",
+      "resource": {
+        "resourceType": "Procedure",
+        "status": "completed",
+        "subject": {
+          "reference": "urn:uuid:4610e8a5-30a2-429d-9a02-34546a8340d8"
+        },
+        "code": {
+          "text": "klinische Untersuchung"
+        }
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:5d174662-75ae-45f1-94ad-0542eb9faa79",
+      "resource": {
+        "resourceType": "Procedure",
+        "status": "completed",
+        "subject": {
+          "reference": "urn:uuid:4610e8a5-30a2-429d-9a02-34546a8340d8"
+        },
+        "code": {
+          "text": "Blutdruckmessung"
+        }
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:0733cf92-2f10-4fa0-ae3f-bc0f432f81c0",
+      "resource": {
+        "resourceType": "Procedure",
+        "status": "completed",
+        "subject": {
+          "reference": "urn:uuid:4610e8a5-30a2-429d-9a02-34546a8340d8"
+        },
+        "code": {
+          "text": "Einleitung einer medikamentösen Therapie mit Ramipril 5 mg einmal täglich"
+        }
+      }
+    }
+  ]
+}

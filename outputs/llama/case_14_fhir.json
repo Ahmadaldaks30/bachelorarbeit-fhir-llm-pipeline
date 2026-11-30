@@ -1,0 +1,55 @@
+{
+  "resourceType": "Bundle",
+  "type": "collection",
+  "entry": [
+    {
+      "fullUrl": "urn:uuid:a6562c00-5408-4bad-9f4f-5a55e4d67d9a",
+      "resource": {
+        "resourceType": "Patient",
+        "name": [
+          {
+            "family": "Klein",
+            "given": [
+              "Maria"
+            ]
+          }
+        ],
+        "birthDate": "1971-04-02"
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:01dbb64c-2969-496b-991e-52c5b56cae18",
+      "resource": {
+        "resourceType": "Condition",
+        "subject": {
+          "reference": "urn:uuid:a6562c00-5408-4bad-9f4f-5a55e4d67d9a"
+        },
+        "verificationStatus": {
+          "coding": [
+            {
+              "system": "http://terminology.hl7.org/CodeSystem/condition-ver-status",
+              "code": "confirmed",
+              "display": "Confirmed"
+            }
+          ]
+        },
+        "code": {
+          "text": "akute Cholezystitis"
+        }
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:2e51719e-de27-4218-b096-f3491511d820",
+      "resource": {
+        "resourceType": "Procedure",
+        "status": "completed",
+        "subject": {
+          "reference": "urn:uuid:a6562c00-5408-4bad-9f4f-5a55e4d67d9a"
+        },
+        "code": {
+          "text": "laparoskopische Cholezystektomie"
+        }
+      }
+    }
+  ]
+}

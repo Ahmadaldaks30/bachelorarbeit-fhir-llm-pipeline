@@ -1,0 +1,28 @@
+{
+  "patient": {
+    "first_name": "Stefan",
+    "last_name": "Wolf",
+    "birth_date": "1980-12-11"
+  },
+  "conditions": [
+    {
+      "text": "akute Pyelonephritis",
+      "status": "confirmed"
+    }
+  ],
+  "observations": [
+    {
+      "text": "Körpertemperatur",
+      "value": 39.0,
+      "unit": "°C"
+    }
+  ],
+  "procedures": [
+    {
+      "text": "Laboruntersuchung"
+    },
+    {
+      "text": "intravenöse antibiotische Therapie mit Ceftriaxon"
+    }
+  ]
+}

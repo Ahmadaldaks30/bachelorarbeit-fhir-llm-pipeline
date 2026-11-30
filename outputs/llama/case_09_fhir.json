@@ -1,0 +1,68 @@
+{
+  "resourceType": "Bundle",
+  "type": "collection",
+  "entry": [
+    {
+      "fullUrl": "urn:uuid:40c05262-1bf7-4e44-87ad-6672836a61b9",
+      "resource": {
+        "resourceType": "Patient",
+        "name": [
+          {
+            "family": "Wagner",
+            "given": [
+              "Julia"
+            ]
+          }
+        ],
+        "birthDate": "1975-08-21"
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:da6292fe-37ce-49a2-ab17-8268e9bb91d4",
+      "resource": {
+        "resourceType": "Condition",
+        "subject": {
+          "reference": "urn:uuid:40c05262-1bf7-4e44-87ad-6672836a61b9"
+        },
+        "verificationStatus": {
+          "coding": [
+            {
+              "system": "http://terminology.hl7.org/CodeSystem/condition-ver-status",
+              "code": "confirmed",
+              "display": "Confirmed"
+            }
+          ]
+        },
+        "code": {
+          "text": "maligner Melanom der linken Schulter"
+        }
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:bf0c1f72-5094-4c2b-8015-105be9d01f4e",
+      "resource": {
+        "resourceType": "Procedure",
+        "status": "completed",
+        "subject": {
+          "reference": "urn:uuid:40c05262-1bf7-4e44-87ad-6672836a61b9"
+        },
+        "code": {
+          "text": "vollständige chirurgische Exzision des Tumors"
+        }
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:bd639312-7bba-421d-ac58-d5245db91ab9",
+      "resource": {
+        "resourceType": "Procedure",
+        "status": "completed",
+        "subject": {
+          "reference": "urn:uuid:40c05262-1bf7-4e44-87ad-6672836a61b9"
+        },
+        "code": {
+          "text": "histopathologische Untersuchung"
+        }
+      }
+    }
+  ]
+}

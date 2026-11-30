@@ -1,0 +1,19 @@
+{
+  "patient": {
+    "first_name": "Andreas",
+    "last_name": "Hoffmann",
+    "birth_date": "1954-01-28"
+  },
+  "conditions": [
+    {
+      "text": "Vorhofflimmern",
+      "status": "confirmed"
+    }
+  ],
+  "observations": [],
+  "procedures": [
+    {
+      "text": "medikamentöse Frequenzkontrolle mit Bisoprolol"
+    }
+  ]
+}

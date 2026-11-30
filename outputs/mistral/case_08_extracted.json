@@ -1,0 +1,25 @@
+{
+  "patient": {
+    "first_name": "Thomas",
+    "last_name": "Berger",
+    "birth_date": "1963-12-03"
+  },
+  "conditions": [
+    {
+      "text": "hepatozelluläres Karzinom",
+      "status": "confirmed"
+    }
+  ],
+  "observations": [
+    {
+      "text": "Läsion im Segment VIII mit Durchmesser von 28 mm",
+      "value": 28,
+      "unit": "mm"
+    }
+  ],
+  "procedures": [
+    {
+      "text": "transarterielle Chemoembolisation (TACE)"
+    }
+  ]
+}

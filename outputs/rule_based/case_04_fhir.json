@@ -1,0 +1,51 @@
+{
+  "resourceType": "Bundle",
+  "type": "collection",
+  "entry": [
+    {
+      "fullUrl": "urn:uuid:86862824-dac4-4427-a7ea-1d55c8845ac5",
+      "resource": {
+        "resourceType": "Patient",
+        "name": [
+          {
+            "family": "Hoffmann",
+            "given": [
+              "Maria"
+            ]
+          }
+        ],
+        "birthDate": "1952-11-07"
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:efdce652-3da6-46d1-baf1-84707e5cbef3",
+      "resource": {
+        "resourceType": "Observation",
+        "status": "final",
+        "subject": {
+          "reference": "urn:uuid:86862824-dac4-4427-a7ea-1d55c8845ac5"
+        },
+        "code": {
+          "text": "Kreatinin"
+        },
+        "valueQuantity": {
+          "value": 2.3,
+          "unit": "mg/dl"
+        }
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:d10fea8b-752e-409b-86f9-4c0dc8eb8007",
+      "resource": {
+        "resourceType": "Procedure",
+        "status": "completed",
+        "subject": {
+          "reference": "urn:uuid:86862824-dac4-4427-a7ea-1d55c8845ac5"
+        },
+        "code": {
+          "text": "Blutuntersuchung"
+        }
+      }
+    }
+  ]
+}

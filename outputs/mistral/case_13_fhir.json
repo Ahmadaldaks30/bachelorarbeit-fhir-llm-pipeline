@@ -1,0 +1,85 @@
+{
+  "resourceType": "Bundle",
+  "type": "collection",
+  "entry": [
+    {
+      "fullUrl": "urn:uuid:8daa7c1a-6c14-467c-a42c-c616dabb840b",
+      "resource": {
+        "resourceType": "Patient",
+        "name": [
+          {
+            "family": "Richter",
+            "given": [
+              "Thomas"
+            ]
+          }
+        ],
+        "birthDate": "1960-09-18"
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:558a675e-333f-418e-8217-25492473056f",
+      "resource": {
+        "resourceType": "Condition",
+        "subject": {
+          "reference": "urn:uuid:8daa7c1a-6c14-467c-a42c-c616dabb840b"
+        },
+        "verificationStatus": {
+          "coding": [
+            {
+              "system": "http://terminology.hl7.org/CodeSystem/condition-ver-status",
+              "code": "confirmed",
+              "display": "Confirmed"
+            }
+          ]
+        },
+        "code": {
+          "text": "akuter Myokardinfarkt"
+        }
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:7591dd56-3ace-42a2-bb74-ad7f9abf89f9",
+      "resource": {
+        "resourceType": "Observation",
+        "status": "final",
+        "subject": {
+          "reference": "urn:uuid:8daa7c1a-6c14-467c-a42c-c616dabb840b"
+        },
+        "code": {
+          "text": "Troponin"
+        },
+        "valueQuantity": {
+          "value": 2.4,
+          "unit": "ng/ml"
+        }
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:cd6ebe36-2650-435c-827c-c5280c9c79be",
+      "resource": {
+        "resourceType": "Procedure",
+        "status": "completed",
+        "subject": {
+          "reference": "urn:uuid:8daa7c1a-6c14-467c-a42c-c616dabb840b"
+        },
+        "code": {
+          "text": "Koronarangiographie"
+        }
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:70143020-6195-4294-b9ca-567a1fb4ba6c",
+      "resource": {
+        "resourceType": "Procedure",
+        "status": "completed",
+        "subject": {
+          "reference": "urn:uuid:8daa7c1a-6c14-467c-a42c-c616dabb840b"
+        },
+        "code": {
+          "text": "Implantation eines Koronarstents"
+        }
+      }
+    }
+  ]
+}

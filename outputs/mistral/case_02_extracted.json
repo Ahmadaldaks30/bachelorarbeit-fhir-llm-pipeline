@@ -1,0 +1,33 @@
+{
+  "patient": {
+    "first_name": "Anna",
+    "last_name": "Schneider",
+    "birth_date": "1965-09-18"
+  },
+  "conditions": [
+    {
+      "text": "arterielle Hypertonie",
+      "status": "confirmed"
+    }
+  ],
+  "observations": [
+    {
+      "text": "Blutdruckmessung",
+      "value": 175,
+      "unit": "mmHg"
+    },
+    {
+      "text": "Blutdruck",
+      "value": 100,
+      "unit": "mmHg"
+    }
+  ],
+  "procedures": [
+    {
+      "text": "Blutdruckmessung"
+    },
+    {
+      "text": "medikamentöse Therapie mit Ramipril 5 mg einmal täglich"
+    }
+  ]
+}

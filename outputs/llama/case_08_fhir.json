@@ -1,0 +1,68 @@
+{
+  "resourceType": "Bundle",
+  "type": "collection",
+  "entry": [
+    {
+      "fullUrl": "urn:uuid:20867baa-dd2d-4650-bb3e-54930cae694d",
+      "resource": {
+        "resourceType": "Patient",
+        "name": [
+          {
+            "family": "Berger",
+            "given": [
+              "Thomas"
+            ]
+          }
+        ],
+        "birthDate": "1963-12-03"
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:5c061e88-bf64-4684-8d48-26a5b0ed524f",
+      "resource": {
+        "resourceType": "Condition",
+        "subject": {
+          "reference": "urn:uuid:20867baa-dd2d-4650-bb3e-54930cae694d"
+        },
+        "verificationStatus": {
+          "coding": [
+            {
+              "system": "http://terminology.hl7.org/CodeSystem/condition-ver-status",
+              "code": "confirmed",
+              "display": "Confirmed"
+            }
+          ]
+        },
+        "code": {
+          "text": "hepatozelluläres Karzinom"
+        }
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:c6f04be4-e080-4faa-bb18-cf676e6a810c",
+      "resource": {
+        "resourceType": "Procedure",
+        "status": "completed",
+        "subject": {
+          "reference": "urn:uuid:20867baa-dd2d-4650-bb3e-54930cae694d"
+        },
+        "code": {
+          "text": "MRT der Leber"
+        }
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:8edcc1cd-0eb2-4511-af3e-212bf589bf80",
+      "resource": {
+        "resourceType": "Procedure",
+        "status": "completed",
+        "subject": {
+          "reference": "urn:uuid:20867baa-dd2d-4650-bb3e-54930cae694d"
+        },
+        "code": {
+          "text": "transarterielle Chemoembolisation (TACE)"
+        }
+      }
+    }
+  ]
+}

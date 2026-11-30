@@ -1,0 +1,28 @@
+{
+  "patient": {
+    "first_name": "Michael",
+    "last_name": "Braun",
+    "birth_date": "1968-02-17"
+  },
+  "conditions": [
+    {
+      "text": "chronic Hepatitis-C infection",
+      "status": "confirmed"
+    }
+  ],
+  "observations": [
+    {
+      "text": "Liver values",
+      "value": 125,
+      "unit": "U/l"
+    }
+  ],
+  "procedures": [
+    {
+      "text": "Labor examination"
+    },
+    {
+      "text": "Antiviral therapy"
+    }
+  ]
+}

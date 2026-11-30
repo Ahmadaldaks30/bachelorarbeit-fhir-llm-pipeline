@@ -1,0 +1,98 @@
+{
+  "resourceType": "Bundle",
+  "type": "collection",
+  "entry": [
+    {
+      "fullUrl": "urn:uuid:177fdb51-8cc5-4a87-b971-3c6a47d7e6e2",
+      "resource": {
+        "resourceType": "Patient",
+        "name": [
+          {
+            "family": "Mustermann",
+            "given": [
+              "Max"
+            ]
+          }
+        ],
+        "birthDate": "1970-03-12"
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:cb939f18-8c5a-489a-a090-e15ad602a12e",
+      "resource": {
+        "resourceType": "Condition",
+        "subject": {
+          "reference": "urn:uuid:177fdb51-8cc5-4a87-b971-3c6a47d7e6e2"
+        },
+        "verificationStatus": {
+          "coding": [
+            {
+              "system": "http://terminology.hl7.org/CodeSystem/condition-ver-status",
+              "code": "confirmed",
+              "display": "Confirmed"
+            }
+          ]
+        },
+        "code": {
+          "text": "Diabetes mellitus Typ 2"
+        }
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:e6bdb8db-f2bd-475d-a90d-2069a6fc7976",
+      "resource": {
+        "resourceType": "Observation",
+        "status": "final",
+        "subject": {
+          "reference": "urn:uuid:177fdb51-8cc5-4a87-b971-3c6a47d7e6e2"
+        },
+        "code": {
+          "text": "HbA1c"
+        },
+        "valueQuantity": {
+          "value": 8.4,
+          "unit": "%"
+        }
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:01673b6c-34ae-4c1a-9356-4cf76645a0d8",
+      "resource": {
+        "resourceType": "Procedure",
+        "status": "completed",
+        "subject": {
+          "reference": "urn:uuid:177fdb51-8cc5-4a87-b971-3c6a47d7e6e2"
+        },
+        "code": {
+          "text": "Blutuntersuchung"
+        }
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:654d26e7-f56c-4d42-a664-3f7300bbf407",
+      "resource": {
+        "resourceType": "Procedure",
+        "status": "completed",
+        "subject": {
+          "reference": "urn:uuid:177fdb51-8cc5-4a87-b971-3c6a47d7e6e2"
+        },
+        "code": {
+          "text": "Diabetologische Beratung"
+        }
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:750c136f-5bf5-4b6f-a981-450a5136a709",
+      "resource": {
+        "resourceType": "Procedure",
+        "status": "completed",
+        "subject": {
+          "reference": "urn:uuid:177fdb51-8cc5-4a87-b971-3c6a47d7e6e2"
+        },
+        "code": {
+          "text": "Medikamentöse Therapie mit Metformin"
+        }
+      }
+    }
+  ]
+}

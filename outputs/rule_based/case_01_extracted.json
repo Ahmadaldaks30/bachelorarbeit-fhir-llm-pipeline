@@ -1,0 +1,31 @@
+{
+  "patient": {
+    "first_name": "Max",
+    "last_name": "Mustermann",
+    "birth_date": "1970-03-12"
+  },
+  "conditions": [
+    {
+      "text": "Diabetes mellitus Typ 2",
+      "status": "confirmed"
+    }
+  ],
+  "observations": [
+    {
+      "text": "HbA1c",
+      "value": 8.4,
+      "unit": "%"
+    }
+  ],
+  "procedures": [
+    {
+      "text": "Blutuntersuchung"
+    },
+    {
+      "text": "Diabetologische Beratung"
+    },
+    {
+      "text": "Medikamentöse Therapie mit Metformin"
+    }
+  ]
+}

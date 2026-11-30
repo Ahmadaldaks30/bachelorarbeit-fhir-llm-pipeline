@@ -1,0 +1,85 @@
+{
+  "resourceType": "Bundle",
+  "type": "collection",
+  "entry": [
+    {
+      "fullUrl": "urn:uuid:92ea6d18-438e-43a9-8363-c851b799de33",
+      "resource": {
+        "resourceType": "Patient",
+        "name": [
+          {
+            "family": "Wolf",
+            "given": [
+              "Stefan"
+            ]
+          }
+        ],
+        "birthDate": "1980-12-11"
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:a45fd4bc-3c29-405f-89af-eae6b377dccf",
+      "resource": {
+        "resourceType": "Condition",
+        "subject": {
+          "reference": "urn:uuid:92ea6d18-438e-43a9-8363-c851b799de33"
+        },
+        "verificationStatus": {
+          "coding": [
+            {
+              "system": "http://terminology.hl7.org/CodeSystem/condition-ver-status",
+              "code": "confirmed",
+              "display": "Confirmed"
+            }
+          ]
+        },
+        "code": {
+          "text": "akute Pyelonephritis"
+        }
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:36ad0587-a718-4433-a36c-813da15bc9ff",
+      "resource": {
+        "resourceType": "Observation",
+        "status": "final",
+        "subject": {
+          "reference": "urn:uuid:92ea6d18-438e-43a9-8363-c851b799de33"
+        },
+        "code": {
+          "text": "Körpertemperatur"
+        },
+        "valueQuantity": {
+          "value": 39.0,
+          "unit": "°C"
+        }
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:7b425bd6-23fb-4555-ade5-4d89a43af08c",
+      "resource": {
+        "resourceType": "Procedure",
+        "status": "completed",
+        "subject": {
+          "reference": "urn:uuid:92ea6d18-438e-43a9-8363-c851b799de33"
+        },
+        "code": {
+          "text": "Laboruntersuchung"
+        }
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:c635524b-6e19-437e-bb65-9069d3395698",
+      "resource": {
+        "resourceType": "Procedure",
+        "status": "completed",
+        "subject": {
+          "reference": "urn:uuid:92ea6d18-438e-43a9-8363-c851b799de33"
+        },
+        "code": {
+          "text": "intravenöse antibiotische Therapie mit Ceftriaxon"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "resourceType": "Bundle",
+  "type": "collection",
+  "entry": [
+    {
+      "fullUrl": "urn:uuid:c741acec-56eb-4edf-851a-cea08bce475d",
+      "resource": {
+        "resourceType": "Patient",
+        "name": [
+          {
+            "family": "Hoffmann",
+            "given": [
+              "Andreas"
+            ]
+          }
+        ],
+        "birthDate": "1954-01-28"
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:33528c89-0759-44c9-8602-f8ecd2c9be29",
+      "resource": {
+        "resourceType": "Condition",
+        "subject": {
+          "reference": "urn:uuid:c741acec-56eb-4edf-851a-cea08bce475d"
+        },
+        "verificationStatus": {
+          "coding": [
+            {
+              "system": "http://terminology.hl7.org/CodeSystem/condition-ver-status",
+              "code": "confirmed",
+              "display": "Confirmed"
+            }
+          ]
+        },
+        "code": {
+          "text": "Vorhofflimmern"
+        }
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:e8b688ea-afda-47de-b818-4f63c50a6f26",
+      "resource": {
+        "resourceType": "Procedure",
+        "status": "completed",
+        "subject": {
+          "reference": "urn:uuid:c741acec-56eb-4edf-851a-cea08bce475d"
+        },
+        "code": {
+          "text": "Elektrokardiographie"
+        }
+      }
+    }
+  ]
+}

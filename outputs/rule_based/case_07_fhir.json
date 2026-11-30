@@ -1,0 +1,59 @@
+{
+  "resourceType": "Bundle",
+  "type": "collection",
+  "entry": [
+    {
+      "fullUrl": "urn:uuid:7029736d-fcee-4b16-88ff-4119c7e94bf2",
+      "resource": {
+        "resourceType": "Patient",
+        "name": [
+          {
+            "family": "Krüger",
+            "given": [
+              "Sabine"
+            ]
+          }
+        ],
+        "birthDate": "1959-06-14"
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:11649696-2736-4f58-acc3-41fa4ab41913",
+      "resource": {
+        "resourceType": "Condition",
+        "subject": {
+          "reference": "urn:uuid:7029736d-fcee-4b16-88ff-4119c7e94bf2"
+        },
+        "verificationStatus": {
+          "coding": [
+            {
+              "system": "http://terminology.hl7.org/CodeSystem/condition-ver-status",
+              "code": "confirmed",
+              "display": "Confirmed"
+            }
+          ]
+        },
+        "code": {
+          "text": "Chronisch obstruktive Lungenerkrankung"
+        }
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:5a4cb1d8-e142-404a-9c59-10222b894532",
+      "resource": {
+        "resourceType": "Observation",
+        "status": "final",
+        "subject": {
+          "reference": "urn:uuid:7029736d-fcee-4b16-88ff-4119c7e94bf2"
+        },
+        "code": {
+          "text": "Sauerstoffsättigung"
+        },
+        "valueQuantity": {
+          "value": 89,
+          "unit": "%"
+        }
+      }
+    }
+  ]
+}

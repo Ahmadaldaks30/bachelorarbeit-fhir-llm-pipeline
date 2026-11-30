@@ -1,0 +1,28 @@
+{
+  "patient": {
+    "first_name": "Peter",
+    "last_name": "Müller",
+    "birth_date": "1958-01-22"
+  },
+  "conditions": [
+    {
+      "text": "Bakterielle Pneumonie",
+      "status": "confirmed"
+    }
+  ],
+  "observations": [
+    {
+      "text": "Körpertemperatur",
+      "value": 39.1,
+      "unit": "°C"
+    }
+  ],
+  "procedures": [
+    {
+      "text": "Röntgenuntersuchung des Thorax"
+    },
+    {
+      "text": "Medikamentöse Therapie mit Amoxicillin"
+    }
+  ]
+}
